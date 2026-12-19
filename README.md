@@ -2,6 +2,10 @@
 
 Choose one EXE. Both include Python and PyQt5. No installation is needed. For FC Online filenames, place **FCO4-Hashes.ini** next to the EXE or select it with **Browse**.
 
+<p align="center">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/22f385d5-6be4-44e5-ad07-bfab318c12f7" />
+</p>
+
 | File | Intended system | Oodle DLL example |
 | --- | --- | --- |
 | **BigExtractor.exe** | 64-bit Windows 10 or 11, bundled Python 3.14 | oo2core_9_win64.dll |
